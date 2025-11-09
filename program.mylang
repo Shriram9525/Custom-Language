@@ -1,0 +1,24 @@
+a = [1,2,3]
+push(a, 10)
+print a
+print length(a)
+print sum(a)
+print rand(1,5)
+
+func greet(name) {
+    print "Hello " + name
+}
+
+greet("Shriram")
+
+for i in 1 to 3 {
+    print i
+}
+
+if length(a) > 3 {
+    print "Array big"
+} else {
+    print "Small"
+}
+
+

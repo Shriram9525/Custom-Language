@@ -1,0 +1,8 @@
+
+print isPrime(17)
+print isPrime(15)
+
+a = [5,3,8,1]
+b = sort(a)
+print b
+print a    # original untouched
